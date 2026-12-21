@@ -1,38 +1,42 @@
-# create-svelte
+# Resume
 
-Everything you need to build a Svelte project, powered by [`create-svelte`](https://github.com/sveltejs/kit/tree/master/packages/create-svelte).
+Source for Chotpisit Adunsehawat's resume, live at **[resume.nacnano.dev](https://resume.nacnano.dev)**.
 
-## Creating a project
+It is a static SvelteKit site. On the web you can tap any line to hide or show it, then print or save a PDF with only the items you picked.
 
-If you're seeing this, you've probably already done this step. Congrats!
+## Editing the content
 
-```bash
-# create a new project in the current directory
-npm create svelte@latest
+All resume content lives in [`src/data`](src/data):
 
-# create a new project in my-app
-npm create svelte@latest my-app
-```
+- `intro.ts`: name, contacts, objective
+- `educations.ts`: education
+- `experiences.ts`: work experience
+- `technologies.ts`: technologies and languages
+- `projects.ts`: projects
+- `achievements.ts`: achievements
+- `others.ts`: other
 
-## Developing
+Set `hide: true` on an item to leave it out of the printed resume by default. It still appears faded on the web, so it can be toggled back on.
 
-Once you've created a project and installed dependencies with `npm install` (or `pnpm install` or `yarn`), start a development server:
+## Development
 
-```bash
-npm run dev
-
-# or start the server and open the app in a new browser tab
-npm run dev -- --open
-```
-
-## Building
-
-To create a production version of your app:
+Requires Node.js 24.
 
 ```bash
-npm run build
+yarn install
+yarn dev        # start the dev server
+yarn build      # build the static site
+yarn preview    # preview the build
 ```
 
-You can preview the production build with `npm run preview`.
+## Checks
 
-> To deploy your app, you may need to install an [adapter](https://kit.svelte.dev/docs/adapters) for your target environment.
+```bash
+yarn lint       # prettier + eslint
+yarn check      # svelte-check
+yarn test       # playwright + vitest
+```
+
+## Deployment
+
+The site is deployed on Vercel with `@sveltejs/adapter-static`.
