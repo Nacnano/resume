@@ -7,8 +7,6 @@ export const technologies: ITechnology[] = [
 			{ text: 'C', hide: false },
 			{ text: 'C++', hide: false },
 			{ text: 'Python', hide: false },
-			{ text: 'HTML', hide: false },
-			{ text: 'CSS', hide: false },
 			{ text: 'JavaScript', hide: false },
 			{ text: 'TypeScript', hide: false },
 			{ text: 'Java', hide: false },
@@ -18,7 +16,7 @@ export const technologies: ITechnology[] = [
 		]
 	},
 	{
-		section: 'Software:',
+		section: 'Frameworks:',
 		details: [
 			{ text: 'Node.js', hide: false },
 			{ text: 'React', hide: false },
@@ -26,8 +24,8 @@ export const technologies: ITechnology[] = [
 			{ text: 'Vue.js', hide: false },
 			{ text: 'TailwindCSS', hide: false },
 			{ text: 'NestJS', hide: false },
-			{ text: 'SvelteJS', hide: false },
-			{ text: 'ExpressJS', hide: false },
+			{ text: 'Svelte', hide: false },
+			{ text: 'Express.js', hide: false },
 			{ text: 'Prisma', hide: false },
 			{ text: 'GraphQL', hide: false },
 			{ text: 'gRPC', hide: false },
@@ -36,16 +34,20 @@ export const technologies: ITechnology[] = [
 		]
 	},
 	{
-		section: 'Data Science:',
+		section: 'AI/ML:',
 		details: [
 			{ text: 'Pandas', hide: false },
 			{ text: 'NumPy', hide: false },
 			{ text: 'Scikit-learn', hide: false },
 			{ text: 'TensorFlow', hide: false },
-			{ text: 'PyTorch', hide: false }
+			{ text: 'PyTorch', hide: false },
+			{ text: 'LangChain', hide: false },
+			{ text: 'LiteLLM', hide: false },
+			{ text: 'Langfuse', hide: false },
+			{ text: 'Hugging Face', hide: false },
+			{ text: 'DeepEval', hide: false }
 		]
 	},
-
 	{
 		section: 'Tools:',
 		details: [
@@ -56,6 +58,7 @@ export const technologies: ITechnology[] = [
 			{ text: 'PostgreSQL', hide: false },
 			{ text: 'MongoDB', hide: false },
 			{ text: 'Redis', hide: false },
+			{ text: 'BigQuery', hide: false },
 			{ text: 'RabbitMQ', hide: false },
 			{ text: 'Selenium', hide: false },
 			{ text: 'Cypress', hide: false },
