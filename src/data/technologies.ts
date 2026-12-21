@@ -54,7 +54,6 @@ export const technologies: ITechnology[] = [
 			{ text: 'Git', hide: false },
 			{ text: 'Docker', hide: false },
 			{ text: 'Kubernetes', hide: false },
-			{ text: 'Helm', hide: false },
 			{ text: 'Terraform', hide: false },
 			{ text: 'PostgreSQL', hide: false },
 			{ text: 'MongoDB', hide: false },
