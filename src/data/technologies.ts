@@ -34,18 +34,13 @@ export const technologies: ITechnology[] = [
 		]
 	},
 	{
-		section: 'Data Science:',
+		section: 'AI/ML:',
 		details: [
 			{ text: 'Pandas', hide: false },
 			{ text: 'NumPy', hide: false },
 			{ text: 'Scikit-learn', hide: false },
 			{ text: 'TensorFlow', hide: false },
-			{ text: 'PyTorch', hide: false }
-		]
-	},
-	{
-		section: 'AI/LLM:',
-		details: [
+			{ text: 'PyTorch', hide: false },
 			{ text: 'LangChain', hide: false },
 			{ text: 'LiteLLM', hide: false },
 			{ text: 'Langfuse', hide: false },
